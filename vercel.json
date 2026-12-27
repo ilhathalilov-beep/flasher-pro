@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/FlasherPro_Setup.exe",
+      "destination": "https://github.com/ilhatkhalilov-beep/flasher-pro/releases/download/v2.0/FlasherPro_Setup.exe"
+    }
+  ]
+}
