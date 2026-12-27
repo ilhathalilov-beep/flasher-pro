@@ -1,8 +1,0 @@
-{
-  "rewrites": [
-    {
-      "source": "/FlasherPro_Setup.exe",
-      "destination": "https://github.com"
-    }
-  ]
-}
